@@ -1,0 +1,7 @@
+task_id,task_name,priority,deadline,duration,profit
+1,Build API,5,12,4,100
+2,Frontend Design,4,20,6,80
+3,Testing,3,15,3,60
+4,Database Setup,5,18,5,90
+5,Deployment,2,25,4,50
+6,Documentation,1,10,3,30
